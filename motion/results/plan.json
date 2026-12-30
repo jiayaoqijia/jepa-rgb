@@ -1,0 +1,20 @@
+{
+  "seed": 326141264016832878387543593562468500728,
+  "cases": 220,
+  "manifest": "667966946c1b4e6d3901dc674f4c9c60c91a2d3d683a7239d4e29009b3577d4d",
+  "revision": "3887a7df8eb57c78dc201614e3feb0b73075d23f",
+  "files": {
+    "entry.py": "4144988d2ddfe3cdf050e15ee5b7a8c5c82f94c216dea944dc95936df297afa2",
+    "bench.py": "849d6c8f659170a6aeac3f890609a524812823f7dbf15ec9a8ad163796a09e23",
+    "rail.py": "14a7fcdec4837a0e44db9b0aa23a29d35e4d2e4411bf62a29355dbf393080e97",
+    "weights.json": "48385b79e900f0da054cd98bbbf27fddb68a4718f964dc969aed7d7aa079ada1",
+    "guide-train.npz": "355a344bba4be915beae5c653d2a9bb7621deef18184e046feed97172bdebaca",
+    "../goal_jepa/evaluate.py": "9e89c231c4e066384948f729642d3c75d9becea2d27e2ea18a9bb774f4430f5d",
+    "../goal_jepa/sim.py": "946c35ceb8c3c1a389b3d5f900e50f9d49547da3712a863287cdb9cf5f978e8e",
+    "../goal_jepa/camera.py": "52f1983093212a2e4b7f88a5f87676789455d7cbe641bf7e4b301c3e8bbdd223",
+    "../goal_jepa/training/transitions.npz": "2e687ee75e6ce3fd4481ec6e27554f20cece45458454f6dc80ed255996d59722",
+    "../policy_src.py": "033d8fe7bd33e13f92d69aaa9fdc118504732f0c77d79cb98e6b731ba0265a8d",
+    "../duel.py": "0bb271a1b1920dff1d9cb6b0766d338037fe83d0102110f72fca1d44a8de52cf"
+  },
+  "bytes": 1951
+}

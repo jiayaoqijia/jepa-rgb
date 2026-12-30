@@ -1,5 +1,11 @@
 # JEPA RGB
 
+**[Predict a moving target from three RGB frames](motion/README.md)** · [Phone video](https://raw.githubusercontent.com/jiayaoqijia/jepa-rgb/motion-jepa/motion/phone.mp4) · [Widescreen video](https://raw.githubusercontent.com/jiayaoqijia/jepa-rgb/motion-jepa/motion/motion.mp4) · [Raw results](motion/results/)
+
+The complete **1,951-byte** policy includes two learned predictors, their weights, RGB processing and arm control. It passed **144/144** fresh trials on a new paired MuJoCo task. The static RGB matcher passed 0/144. Adding a fitted, clipped linear motion predictor raised it to 86/144. The learned model predicts a separate guide’s position 240 ms ahead and chooses letter slots. Handwritten code controls the simulated arms.
+
+## Earlier goal photo experiment
+
 **[Learned JEPA experiment](goal_jepa/README.md)** · [Watch the 29-second demo](https://raw.githubusercontent.com/jiayaoqijia/jepa-rgb/goal-jepa/goal_jepa/goal-jepa.mp4) · [Evidence and controls](goal_jepa/results/summary.json)
 
 Given a goal photo, the robot arranged the four letters in 12 orders held out from training. A 2,605-parameter model and a simple RGB matcher both passed 192/192 simulated trials. On 96 additional starts, an early stopping rule preserved the full score and saved 1.63 simulated seconds per trial. The new model chooses destinations. The hand-written controller handles the arms. The learned version takes 26,441 bytes including weights, or 28,668 bytes with adaptive stopping.

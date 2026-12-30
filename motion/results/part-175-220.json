@@ -1,0 +1,11 @@
+{
+  "start": 175,
+  "stop": 220,
+  "python": "3.12.3",
+  "platform": "Linux",
+  "machine": "x86_64",
+  "mujoco": "4.2.0",
+  "numpy": "2.6.0",
+  "manifest": "667966946c1b4e6d3901dc674f4c9c60c91a2d3d683a7239d4e29009b3577d4d",
+  "scores": "5df157de203fb5590c4cbe0153edd4751015e463a6b5a12fe7e6c576010efbd7"
+}

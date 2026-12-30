@@ -47,6 +47,7 @@ def main():
         ["stats.py", "--check"],
         ["-m", "unittest", "goal_jepa.test_goal"],
         ["-m", "goal_jepa.report", "--check"],
+        ["-m", "unittest", "motion.test_motion"],
     ):
         subprocess.run([sys.executable, *command], cwd=ROOT, check=True)
     with early.use_earlier() as directory:
@@ -60,9 +61,13 @@ def main():
     movie = ROOT / "goal_jepa/goal-jepa.mp4"
     frames, seconds = imageio_ffmpeg.count_frames_and_secs(str(movie))
     require(frames == 723 and abs(seconds - frames / 25) < 0.02, "Goal movie duration")
-    print(
-        "Verified release studies, goal-conditioned experiments and all three movies."
-    )
+    for name, count in [("motion", 607), ("phone", 687)]:
+        movie = ROOT / "motion" / f"{name}.mp4"
+        frames, seconds = imageio_ffmpeg.count_frames_and_secs(str(movie))
+        require(
+            frames == count and abs(seconds - frames / 25) < 0.02, name + " duration"
+        )
+    print("Verified release studies, goal and motion experiments and all five movies.")
 
 
 if __name__ == "__main__":
