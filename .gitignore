@@ -1,0 +1,10 @@
+.bootstrap/
+.venv/
+__pycache__/
+external/
+scratch/
+runs/
+*.pyc
+.ruff_cache/
+.probe-env/
+.DS_Store

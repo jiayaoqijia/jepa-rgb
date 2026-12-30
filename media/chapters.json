@@ -1,0 +1,42 @@
+[
+  {
+    "task": "jepa",
+    "index": 13,
+    "seed": 7275503227349502515,
+    "start": 0.0,
+    "rate": 3,
+    "stop": 9.36
+  },
+  {
+    "task": "jepa_perturbation",
+    "index": 8,
+    "seed": 398196398674030944,
+    "start": 9.36,
+    "rate": 3,
+    "stop": 20.68
+  },
+  {
+    "task": "cube_turn",
+    "index": 2,
+    "seed": 812946715472103974,
+    "start": 20.68,
+    "rate": 2,
+    "stop": 28.84
+  },
+  {
+    "task": "marker_insertion",
+    "index": 21,
+    "seed": 6466449124540191759,
+    "start": 28.84,
+    "rate": 2,
+    "stop": 36.48
+  },
+  {
+    "task": "airpods_insertion",
+    "index": 4,
+    "seed": 5563745436838647908,
+    "start": 36.48,
+    "rate": 2,
+    "stop": 44.84
+  }
+]

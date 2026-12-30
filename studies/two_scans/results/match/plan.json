@@ -1,0 +1,32 @@
+{
+  "revision": "3887a7df8eb57c78dc201614e3feb0b73075d23f",
+  "policies": {
+    "entry": {
+      "bytes": 1596,
+      "sha256": "422a6ef9efb0011d7f21863866d8200d4cbc193fd199ada4b679560ffa0d2880",
+      "plain_bytes": 2947,
+      "plain_sha256": "1ca840e000f7355c574e786d8a4b40b89919a9e43fc7027c5c462fb1199e78ed"
+    },
+    "baseline": {
+      "bytes": 2265,
+      "sha256": "1b7a4cec222f6214609ee88d492c8381392ce94ec736ce7fc99941807ad28b8e",
+      "plain_bytes": 4050,
+      "plain_sha256": "6c548a9d82977cd0db75d7744a7082b9702e0a29871f1f303f99ea8c92a60cd5"
+    },
+    "previous": {
+      "bytes": 1996,
+      "sha256": "e7acf3381275fd7c476959a1b93dd4d36904b74eec29c54c3744ff04b4fbe007",
+      "plain_bytes": 3223,
+      "plain_sha256": "8233ffe9214b8c3b3c36bb3d4f92efbb1c6640a123240ab1892971a5d8bf7f74"
+    }
+  },
+  "runner": "0bb271a1b1920dff1d9cb6b0766d338037fe83d0102110f72fca1d44a8de52cf",
+  "canonical": "f1c8cac223715c1cd38575195150218919a6a05299305ccd50163f5392aae23c",
+  "prior": "22fc99f1b2c159673332a2479641d589860252e6e1c6e16bb5796fb49afcfecc",
+  "seed": 215515067059157521024659782902287876131,
+  "n": 540,
+  "extra": 0.22,
+  "focus": 800,
+  "manifest": "9a2e68993f35f525ba9c26e5658fc72e0aa17ed25d5cb283467f7c502274a935",
+  "created": "2026-12-30T10:11:46Z"
+}

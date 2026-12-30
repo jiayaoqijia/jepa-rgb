@@ -1,0 +1,12 @@
+compact.py text eol=lf
+*.jsonl text eol=lf
+*.mp4 binary
+*.npz binary
+*.png binary
+policy_src.py text eol=lf
+*.json text eol=lf
+duel.py text eol=lf
+*.jpg binary
+*.py text eol=lf
+entry.py binary
+main.py binary

@@ -1,0 +1,15 @@
+[project]
+name = "jepa-rgb"
+version = "3.0.0"
+description = "A camera-only policy and reproducible paired evaluation of five dual-arm MuJoCo tasks"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "numpy==2.6.0",
+  "mujoco==4.2.0",
+  "zopfli==0.4.3",
+  "pillow==13.0.0",
+  "imageio-ffmpeg==0.8.2",
+]
+
+[tool.uv]
+package = false

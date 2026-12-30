@@ -1,0 +1,13 @@
+{
+  "manifest": "b3363d43af3e09e15584cf8a21542de1d74d2206a8fdde59188d142fdbd1b8c6",
+  "python": "3.12.3",
+  "platform": "Linux",
+  "arch": "x86_64",
+  "mujoco": "4.2.0",
+  "numpy": "2.6.0",
+  "gl": "osmesa",
+  "start": 1820,
+  "stop": 1890,
+  "jobs": 6,
+  "sha256": "974388e8973a17ca3e92e0545e0fc6afd78a153de13330b1f762b7c7b26e064e"
+}

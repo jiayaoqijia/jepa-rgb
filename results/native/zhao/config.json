@@ -1,0 +1,43 @@
+{
+  "split": "test",
+  "n": 40,
+  "j": 5,
+  "root": 209130820559869979751544878221508519254,
+  "files": {
+    "scene.py": "d5ffc96419189764c53425e5c4daffd50e898003049bd4ed02c8d6363dd09b3c",
+    "evaluate.py": "818a6d505dd5c1bbaa8eb61d226b77c2107c3ad02c2befb126a599ea43bf7dd9",
+    "sim.py": "77d4d60147349ba62e8f232444a2e567f04baa325755f71e659ec1ab466e5821",
+    "policy.py": "fa2a14dc984a6c29328b494e961cb886da09f85dc0ba86daa689471cf8d71f33",
+    "requirements.txt": "83ad5b93fda5ba4a7b680ae854ef99c775d2226c1744d3e0251c5c20b0790117",
+    "jointed/__init__.py": "478cd182a1b08bc34a2b87ca220711293f1ea018b73a654013f4e39453be7b52",
+    "jointed/model.py": "eb6fd5dd8316051deebfba3efc675df009a2f9d5ed04824309a241a8130bd9fa",
+    "jointed/layout.py": "a23dc89aa6479c5e22486a6c179fa4edbfa17bb099dc0827efe6535234f3dcc3",
+    "jointed/sim.py": "a3e02b7ea16e26e5be4e9b27c5f29549076f71bbb27a85df552346d58e41bf83",
+    "jointed/policy.py": "4fa6215c4588c07cd0928b2cc1b3403fa4c8df906734fe01dccc968bacf4ee33",
+    "jointed/evaluate.py": "a89bde77f0a28c84f59d9c2b4447e38fa93bb879e7eec970ef0f833ccbe53eec",
+    "rgb/vision.py": "715cb2e09a6e18b26bfba9733743eb70d2abfda9b4899909411c60f8b6da1837",
+    "rgb/calibration.py": "52bc5e791f6113bdcd9c7e7ddd1ee26c34a4c05ba03288686632a6c750ae27e4",
+    "rgb/policy.py": "eac70d855c96e0fdb0126d4ca84841c74f158287ad896e0e31900e9ffad78f33",
+    "rgb/__init__.py": "75fa5aac82c2993aa1a7b862c286b7299fa00b46a5403641bf7fdf7d93c08f20",
+    "rgb/sim.py": "2de5406395cc01864940cd650bb4560fd068f4e6bd5660bacfee8dc984c96ed2",
+    "rgb/evaluate.py": "de81fd89db0fa58214f98cd98b3330b703d3995afb47518126092a244d5e15a2",
+    "rgb/sensor.cpp": "851191af763a3ede627152e01563133426986efd4c9badc6fe0bf3ed11fba12c",
+    "rgb/camera.py": "dcb30c67bf853633e8b8315394822d8e7c3c602be8028e0eae2f4f84ef1b2de5",
+    "camera_cpu.cpp": "368f0e8ccd150b981a53db910f064ceb061c7a514a5803e86e60026020a04c98",
+    "jointed/film.py": "edaa6df6eeb6a0cbf6cfdd648e80dbe31d065e75a3a3131fc7b3c27bcbba5068",
+    "cameras.py": "aef2bc379aea9e1a816c8b1aff6bceea20785d8746327617fbc1117723c845da"
+  },
+  "manifest": "4af7b57f4a70c3e308843a2258541de42a943f235464af9d7f54005e9aa0e9f0",
+  "bytes": 4335,
+  "policy": {
+    "rgb/vision.py": "715cb2e09a6e18b26bfba9733743eb70d2abfda9b4899909411c60f8b6da1837",
+    "rgb/calibration.py": "52bc5e791f6113bdcd9c7e7ddd1ee26c34a4c05ba03288686632a6c750ae27e4",
+    "rgb/policy.py": "eac70d855c96e0fdb0126d4ca84841c74f158287ad896e0e31900e9ffad78f33"
+  },
+  "observation": "RGB uint8 only, named task (push maps to jepa)",
+  "python": "3.13.18",
+  "mujoco": "4.2.0",
+  "numpy": "2.6.0",
+  "replay": true,
+  "rig": "PiPER-derived dual 6R with custom jaws"
+}

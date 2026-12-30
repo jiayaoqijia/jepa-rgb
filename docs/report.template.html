@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JEPA RGB • Five MuJoCo tasks</title>
+<style>
+:root{color-scheme:dark;--ink:#edf5f6;--line:#29363f;--a:#77ebc7;--body:#b3c3cb;--back:#101720;--mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--back);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:1280px;padding:0 36px 45px;margin:auto}header,footer,.spread{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header,footer{padding:24px 0;color:var(--body);font:13px/1.4 var(--mono);letter-spacing:.06em;border-bottom:1px solid var(--line)}
+.mark{display:inline-block;width:16px;height:16px;background:var(--a);border-radius:50%;vertical-align:middle;margin-right:10px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5vw,69px);letter-spacing:-.038em;line-height:1.05;font-weight:650}
+h2{font-size:clamp(28px,3vw,41px);letter-spacing:-.029em;line-height:1.16;margin:8px 0 13px}h3{font-size:21px;letter-spacing:-.02em}
+p{color:var(--body);max-width:840px;margin:10px 0}b{color:var(--ink)}.eyebrow{font:13px/1.45 var(--mono);letter-spacing:.09em;color:var(--a);text-transform:uppercase}
+.spread{padding:32px 0 26px;align-items:flex-end}.spread p{margin-bottom:0}.rate{flex-shrink:0;text-align:right;padding-bottom:2px}.rate strong{display:block;font-size:clamp(31px,3vw,43px);font-weight:550;letter-spacing:-.04em;line-height:1.3;font-variant-numeric:tabular-nums}
+.player{display:grid;grid-template-columns:minmax(0,1fr) 255px;border:1px solid var(--line);background:#0c1118;border-radius:12px;overflow:hidden}
+video{background:#070b0e;display:block;aspect-ratio:16/9;width:100%;align-self:center}video[hidden]{display:none}
+nav{padding:20px 15px 16px;border-left:1px solid var(--line)}nav .eyebrow{margin:0 10px 10px;color:#a0b4bc;font-size:12px}nav .eyebrow.later{margin-top:23px;padding-top:18px;border-top:1px solid var(--line)}
+button{cursor:pointer;color:var(--body);border:0;border-radius:6px;padding:11px 10px;font-weight:500;line-height:1.3;font-family:inherit;font-size:15px;text-align:left;background:transparent;display:flex;align-items:center;gap:10px;width:100%}
+button:hover,button:focus-visible{background:#1b2935;color:white}button span{font:12px var(--mono);color:#8aa2ae}
+button[aria-current=true]{background:#1d3738;color:var(--a)}button[aria-current=true] span{color:inherit}
+small{font-size:14px;color:var(--body);display:block;margin-top:13px;line-height:1.5}
+section{padding:32px 0;margin-top:24px;border-top:1px solid var(--line)}
+.wrap{overflow:auto;margin-top:22px}table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+td,th{padding:12px 14px;text-align:right;border-bottom:1px solid var(--line)}th:first-child{text-align:left;padding-left:0}th{font-weight:500}thead th{font-family:var(--mono);font-size:13px;color:var(--body)}tfoot{background:#18262e}tfoot th:first-child{padding-left:12px}td:nth-child(3),thead th:nth-child(3){color:var(--a)}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:40px}.columns p{font-size:16px}a{color:var(--a);text-underline-offset:3px}
+footer{border-top:1px solid var(--line);border-bottom:0}code{font:14px var(--mono);color:#cee1eb}
+@media(max-width:990px){.player{grid-template-columns:1fr}nav{border-left:0;border-top:1px solid var(--line);padding:12px;display:flex;flex-wrap:wrap;gap:6px}button{width:auto;padding:7px}nav .eyebrow{display:none}.spread{align-items:flex-start;flex-direction:column}.rate{text-align:left}.rate strong{display:inline;margin-right:18px}main{padding:0 22px 26px}.columns{grid-template-columns:1fr;gap:20px}}
+@media(max-width:620px){body{font-size:16px}header,footer{font-size:11px}main{padding:0 14px 25px}.rate .eyebrow{display:block;font-size:12px}.spread{padding:26px 0 16px;gap:8px}nav{padding:6px}button{font-size:13px;gap:6px}td,th{padding:10px}section{padding:24px 0}}
+.brief{display:none}
+@media(max-width:620px){
+.brief{display:inline}.full{display:none}
+.player{grid-template-columns:minmax(0,1fr)}
+table{white-space:normal;font-size:13px;line-height:1.35}
+thead th{font-size:11px}td,th{padding:10px 5px}th:first-child{max-width:8em}
+tfoot th:first-child{padding-left:6px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><div><span class="mark"></span>JEPA RGB</div><span>MUJOCO SIMULATION &nbsp; / &nbsp; 03</span></header>
+<div class="spread">
+<div><h1>Five tasks in 1,593&nbsp;bytes</h1><p>A hand-coded controller turns RGB snapshots into 14 joint commands every 2 ms.</p></div>
+<div class="rate"><strong>@@RATE@@</strong><span class="eyebrow">Fresh starts passed</span></div>
+</div>
+<div class="player">
+<video controls muted playsinline preload="metadata" poster="@@POSTER@@" aria-label="Five simulated tasks and the actual controller inputs" src="@@FIRST@@"></video>
+<video controls muted playsinline preload="metadata" hidden aria-label="Two failed letter recoveries compared with the new policy" src="@@SECOND@@"></video>
+<nav aria-label="Chapters">
+<div class="eyebrow">Shifted starts</div>
+@@CHAPTERS@@
+<div class="eyebrow later">Failure replays</div>
+<button data-clip="1" data-start="0" data-stop="12.44"><span>06</span>A before P</button>
+<button data-clip="1" data-start="12.44" data-stop="26.08"><span>07</span>The late move</button>
+</nav></div>
+<small>The large view renders saved Linux poses. The right panel in the first film holds each camera’s latest observation until the next request. Both films are silent simulations with the playback speed shown on screen.</small>
+<section>
+<div class="eyebrow">Paired test &nbsp; / &nbsp; Linux x86-64</div>
+<h2>Same starts, three controllers</h2>
+<p>Each number counts completed tasks. All three policies ran on the same 2,100 starts, including 300 extra shifted recoveries and 300 extra shifted earbud insertions.</p>
+<div class="wrap"><table>
+<thead><tr><th scope="col">Task</th><th scope="col">Starts</th><th scope="col"><span class="full">1,593 B</span><span class="brief">Ours</span></th><th scope="col"><span class="full">Previous · 1,996 B</span><span class="brief">Prior</span></th><th scope="col"><span class="full">Brian · 2,265 B</span><span class="brief">Brian</span></th></tr></thead>
+<tbody>@@TASKS@@</tbody><tfoot>@@OVERALL@@</tfoot>
+</table></div>
+<small>The 1,593-byte controller recorded @@PAIRED@@ against Brian on disagreements, with an exact two-sided McNemar p-value of @@P@@. This draw gives extra weight to recovery and earbud starts.</small>
+</section>
+<div class="columns">
+<div><h3>Two different failures</h3>
+<p>A gripper clipping the A block prompted a new pickup order. That two-scan version passed @@OLD@@ starts. On trial 75, E moved again after a missed grasp. A second miss appeared on trial 6365. The release adds a third scan. It passed all 1,880 recovery cases from that earlier draw. Those replays are excluded from the fresh score above.</p></div>
+<div><h3>What counts as a byte</h3>
+<p><code>entry.py</code> includes image processing, motion and decoding. The exact same source in the upstream format takes 1,837 bytes. <a href="https://x.com/cheng_zhenglin/status/2137841881212150237">Cheng’s 999-byte program</a> takes a point-cloud interface and external motion helpers. Its count is 594 bytes smaller.</p></div>
+</div>
+<footer><span>HAND-CODED CONTROL &nbsp; / &nbsp; NO TRAINING</span><a href="https://github.com/brian-muen/2265/tree/3887a7df8eb57c78dc201614e3feb0b73075d23f">Pinned simulator</a></footer>
+</main>
+<script>
+const videos=[...document.querySelectorAll("video")],buttons=[...document.querySelectorAll("nav button")];
+function select(i,t){
+ for(const b of buttons)b.setAttribute("aria-current",String(Number(b.dataset.clip)===i&&Number(b.dataset.start)<=t&&t<Number(b.dataset.stop)));
+}
+buttons.forEach(b=>b.addEventListener("click",()=>{
+ const i=Number(b.dataset.clip),start=Number(b.dataset.start);
+ videos.forEach((v,j)=>{v.pause();v.hidden=j!==i});
+ videos[i].currentTime=start;
+ select(i,start);videos[i].play().catch(()=>{});
+}));
+videos.forEach((v,i)=>v.addEventListener("timeupdate",()=>{if(!v.hidden)select(i,v.currentTime)}));
+select(0,0);
+</script></body></html>

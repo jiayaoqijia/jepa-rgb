@@ -1,0 +1,17 @@
+test_blackout_and_idle (benchmark.test_policy.CameraPolicy.test_blackout_and_idle) ... ok
+test_bounds (benchmark.test_policy.CameraPolicy.test_bounds) ... ok
+test_complete_source (benchmark.test_policy.CameraPolicy.test_complete_source) ... ok
+test_isolated_playback (benchmark.test_policy.CameraPolicy.test_isolated_playback) ... ok
+test_stale_head (benchmark.test_policy.CameraPolicy.test_stale_head) ... ok
+test_step_and_view_boundary (benchmark.test_policy.CameraPolicy.test_step_and_view_boundary) ... ok
+test_trials (benchmark.test_policy.CameraPolicy.test_trials) ... ok
+test_both_slots_are_used_and_hold_an_earbud (benchmark.test_scene.SceneTest.test_both_slots_are_used_and_hold_an_earbud) ... ok
+test_hand_is_visible_to_the_policy_camera (benchmark.test_scene.SceneTest.test_hand_is_visible_to_the_policy_camera) ... ok
+test_hand_moves_only_its_block (benchmark.test_scene.SceneTest.test_hand_moves_only_its_block) ... ok
+test_props_rest_where_they_start (benchmark.test_scene.SceneTest.test_props_rest_where_they_start) ... ok
+test_policy_run_is_identical (benchmark.test_studio.StudioTest.test_policy_run_is_identical) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 31.647s
+
+OK

@@ -1,0 +1,50 @@
+{
+  "airpods_insertion": {
+    "steps": 6891,
+    "frames": 3,
+    "max_error": 0.0,
+    "sha256": "0f63719854d7f751d45e4090c78b4aa39b23c3838b27cd390774cb0d6a243239"
+  },
+  "cube_turn": {
+    "steps": 6689,
+    "frames": 2,
+    "max_error": 0.0,
+    "sha256": "4e38051e5d557817343b39324705f74127206b9603bd184210e292ea3a624468"
+  },
+  "jepa": {
+    "steps": 11860,
+    "frames": 7,
+    "max_error": 0.0,
+    "sha256": "abbfa5ff4c96ea3af2820de7e784167196afca3505f4614e4668da8d237e61de"
+  },
+  "jepa_perturbation": {
+    "steps": 14784,
+    "frames": 8,
+    "max_error": 0.0,
+    "sha256": "78150d5eba6bdc071ec2eed88d519adc98bb918d44f58ff4fa6114bb02befd5d"
+  },
+  "late_entry": {
+    "steps": 17419,
+    "frames": 9,
+    "max_error": 0.0,
+    "sha256": "a4c162cd1de845af5607f31e2b5d34df09d62d0bf131da481dd3d9cf5de55697"
+  },
+  "marker_insertion": {
+    "steps": 6198,
+    "frames": 3,
+    "max_error": 0.0,
+    "sha256": "2af0913b8f1803b036f17d1e345692bb278942d003f1ce71a628094fc2747c50"
+  },
+  "repair_entry": {
+    "steps": 14449,
+    "frames": 8,
+    "max_error": 0.0,
+    "sha256": "1cba70ca87a9252c71cf05b58fd52617fb4eda8d55cf36753bdfd7907d72d181"
+  },
+  "repair_previous": {
+    "steps": 15602,
+    "frames": 9,
+    "max_error": 0.0,
+    "sha256": "c5f0899766990eed05a63beeb6663a528c9fec7a32d59a7c26e98a10002a5716"
+  }
+}

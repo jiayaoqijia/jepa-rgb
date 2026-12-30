@@ -1,0 +1,50 @@
+{
+  "airpods_insertion": {
+    "steps": 6747,
+    "poses": 339,
+    "frames": 3,
+    "score_match": true
+  },
+  "cube_turn": {
+    "steps": 7417,
+    "poses": 372,
+    "frames": 2,
+    "score_match": true
+  },
+  "jepa": {
+    "steps": 11792,
+    "poses": 591,
+    "frames": 6,
+    "score_match": true
+  },
+  "jepa_perturbation": {
+    "steps": 14196,
+    "poses": 711,
+    "frames": 7,
+    "score_match": true
+  },
+  "late_entry": {
+    "steps": 13912,
+    "poses": 697,
+    "frames": 7,
+    "score_match": true
+  },
+  "marker_insertion": {
+    "steps": 6063,
+    "poses": 305,
+    "frames": 3,
+    "score_match": true
+  },
+  "repair_entry": {
+    "steps": 13984,
+    "poses": 701,
+    "frames": 7,
+    "score_match": true
+  },
+  "repair_previous": {
+    "steps": 15602,
+    "poses": 782,
+    "frames": 9,
+    "score_match": true
+  }
+}
