@@ -1,0 +1,11 @@
+{
+  "method": "direct",
+  "successes": 118,
+  "episodes": 192,
+  "scores_sha256": "59b3609321df832d3c36a7354e44b453e16b9b969f6df7ebc07126a035b38ea9",
+  "arch": "x86_64",
+  "os": "Linux",
+  "python": "3.12.3",
+  "mujoco": "4.2.0",
+  "numpy": "2.6.0"
+}

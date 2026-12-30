@@ -1,0 +1,11 @@
+{
+  "method": "fixed",
+  "successes": 16,
+  "episodes": 192,
+  "scores_sha256": "d9148d20c4a6c2acf8cb2b456c8b91a595df577bbbdfe6ca1876be7fcf6be57e",
+  "arch": "x86_64",
+  "os": "Linux",
+  "python": "3.12.3",
+  "mujoco": "4.2.0",
+  "numpy": "2.6.0"
+}

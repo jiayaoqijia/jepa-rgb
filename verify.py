@@ -42,7 +42,12 @@ def main():
     check_files()
     check_physics_log(ROOT)
     check_physics_log(early.STUDY)
-    for command in (["test_project.py"], ["stats.py", "--check"]):
+    for command in (
+        ["test_project.py"],
+        ["stats.py", "--check"],
+        ["-m", "unittest", "goal_jepa.test_goal"],
+        ["-m", "goal_jepa.report", "--check"],
+    ):
         subprocess.run([sys.executable, *command], cwd=ROOT, check=True)
     with early.use_earlier() as directory:
         capture.check(directory / "results/match", directory / "evidence")
@@ -52,8 +57,11 @@ def main():
         frames, seconds = imageio_ffmpeg.count_frames_and_secs(str(file))
         require(frames == count and abs(seconds - count / 25) < 0.02, "Movie duration")
         print(name, frames, "frames", seconds, "seconds")
+    movie = ROOT / "goal_jepa/goal-jepa.mp4"
+    frames, seconds = imageio_ffmpeg.count_frames_and_secs(str(movie))
+    require(frames == 723 and abs(seconds - frames / 25) < 0.02, "Goal movie duration")
     print(
-        "Verified both manifests, the raw scores, eight recordings per build and both movies."
+        "Verified release studies, goal-conditioned experiments and all three movies."
     )
 
 

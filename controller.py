@@ -8,7 +8,12 @@ Heights are also millimetres and angles are radians.
 import numpy as np
 
 
-def policy():
+def policy(choose_slot=None):
+    """With no argument, run the original five-task controller unchanged.
+
+    The optional research hook sees an RGB head frame and the index of the
+    letter the controller chose to pick. It returns a destination column.
+    """
     half = np.pi / 2
     angle = np.angle
 
@@ -81,7 +86,7 @@ def policy():
             red - green > 0.5,
             image.max(0) < 0.25,
         )
-        return red, green, blue, masks
+        return red, green, blue, masks, raw
 
     def project(
         mask, z=12, origin=-420j, cam_z=650, direction=1, focal=305, axis=rot(half / 2)
@@ -98,7 +103,7 @@ def policy():
     # Only letters require rescans. The third pass can see a second relocation
     # that happens after a failed first grasp and a successful second grasp.
     for _ in (0, 1, 2):
-        red, green, blue, masks = yield from observe(0)
+        red, green, blue, masks, head = yield from observe(0)
         cup = project((green - red > 0.2) & (green > blue) & (blue > 0.5), 43)
         colored = project(np.ptp([red, green, blue], 0) > 0.35)
         if not len(colored):
@@ -138,7 +143,7 @@ def policy():
 
             if job < 4:
                 yield from [state.ravel()] * 315
-            r, g, b, local = yield from observe(arm + 1)
+            r, g, b, local, _ = yield from observe(arm + 1)
             if job < 4:
                 if not local[job].any():
                     return  # Stale or occluded. Never command a non-finite target.
@@ -149,9 +154,12 @@ def policy():
                     (-18 - 36j, -25 - 26j, 0),
                     (21 - 26j, 21 - 26j, 0.25),
                 ][job]
+                slot = job if choose_slot is None else choose_slot(head, job)
+                if type(slot) is not int or not 0 <= slot < 4:
+                    raise ValueError("Expected a destination column in 0..3")
                 yaw += 0.63 * (1 - job % 2)
                 yield from pinch(point + pick * rot(yaw), yaw + roll, 6, 11, 4)
-                yield from pinch(place + 90 * job - 135 - 75j, roll, 6, 4, 11)
+                yield from pinch(place + 90 * slot - 135 - 75j, roll, 6, 4, 11)
             elif job == 4:
                 # Estimate case yaw and find the open seat from the wrist view.
                 points = wrist(r > 1.5, 2)
@@ -221,6 +229,8 @@ def policy():
                 arm = 0
                 yield from pinch(point, yaw, 29, 24, 35, 2, 84, 1.3, pitch)
             yield from move()
+            if choose_slot is not None and job < 4:
+                head = yield 0  # Aligned post-action image, both arms parked.
         yield from [state.ravel()] * 465
         if job > 3:
             break

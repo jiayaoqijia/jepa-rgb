@@ -1,0 +1,197 @@
+{
+  "primary": {
+    "forward": {
+      "jepa": {
+        "episodes": 96,
+        "passed": 96,
+        "seconds": 23.474229,
+        "max_mm": 3.8034
+      },
+      "jepa_perturbation": {
+        "episodes": 96,
+        "passed": 96,
+        "seconds": 28.868208,
+        "max_mm": 3.1101
+      },
+      "all": {
+        "episodes": 192,
+        "passed": 192,
+        "seconds": 26.171219,
+        "max_mm": 3.8034
+      }
+    },
+    "direct": {
+      "jepa": {
+        "episodes": 96,
+        "passed": 96,
+        "seconds": 23.474229,
+        "max_mm": 3.8034
+      },
+      "jepa_perturbation": {
+        "episodes": 96,
+        "passed": 22,
+        "seconds": 28.854833,
+        "max_mm": 274.5257
+      },
+      "all": {
+        "episodes": 192,
+        "passed": 118,
+        "seconds": 26.164531,
+        "max_mm": 274.5257
+      }
+    },
+    "template": {
+      "jepa": {
+        "episodes": 96,
+        "passed": 96,
+        "seconds": 23.474229,
+        "max_mm": 3.8034
+      },
+      "jepa_perturbation": {
+        "episodes": 96,
+        "passed": 96,
+        "seconds": 28.868208,
+        "max_mm": 3.1101
+      },
+      "all": {
+        "episodes": 192,
+        "passed": 192,
+        "seconds": 26.171219,
+        "max_mm": 3.8034
+      }
+    },
+    "fixed": {
+      "jepa": {
+        "episodes": 96,
+        "passed": 8,
+        "seconds": 23.491583,
+        "max_mm": 271.1846
+      },
+      "jepa_perturbation": {
+        "episodes": 96,
+        "passed": 8,
+        "seconds": 28.947896,
+        "max_mm": 271.1358
+      },
+      "all": {
+        "episodes": 192,
+        "passed": 16,
+        "seconds": 26.21974,
+        "max_mm": 271.1846
+      }
+    }
+  },
+  "offline": {
+    "decisions": 864,
+    "correct": {
+      "weights": 864,
+      "initial": 106,
+      "model-23": 864,
+      "model-41": 864,
+      "no-inverse": 864,
+      "zero_context": 864,
+      "rotated_goal": 0,
+      "original_direct": 790,
+      "softmax_direct": 864
+    },
+    "future_embedding": {
+      "jepa": {
+        "moves": 384,
+        "mse": {
+          "forward": 0.00148,
+          "unchanged": 1.39238,
+          "wrong_column": 2.36414,
+          "rotated_context": 1.91926
+        }
+      },
+      "jepa_perturbation": {
+        "moves": 480,
+        "mse": {
+          "forward": 0.43064,
+          "unchanged": 1.11447,
+          "wrong_column": 2.27577,
+          "rotated_context": 2.57843
+        }
+      }
+    },
+    "coordinate_std": [
+      0.9959,
+      1.0924,
+      1.1127,
+      1.0424
+    ],
+    "effective_rank": 3.9764
+  },
+  "confirmation": {
+    "full": {
+      "jepa": {
+        "episodes": 48,
+        "passed": 48,
+        "seconds": 23.520542,
+        "max_mm": 3.3541
+      },
+      "jepa_perturbation": {
+        "episodes": 48,
+        "passed": 48,
+        "seconds": 28.97175,
+        "max_mm": 3.8263
+      },
+      "all": {
+        "episodes": 96,
+        "passed": 96,
+        "seconds": 26.246146,
+        "max_mm": 3.8263
+      }
+    },
+    "adaptive": {
+      "jepa": {
+        "episodes": 48,
+        "passed": 48,
+        "seconds": 20.730542,
+        "max_mm": 3.3541
+      },
+      "jepa_perturbation": {
+        "episodes": 48,
+        "passed": 48,
+        "seconds": 28.50675,
+        "max_mm": 3.8263
+      },
+      "all": {
+        "episodes": 96,
+        "passed": 96,
+        "seconds": 24.618646,
+        "max_mm": 3.8263
+      }
+    },
+    "softmax": {
+      "jepa": {
+        "episodes": 48,
+        "passed": 48,
+        "seconds": 23.520542,
+        "max_mm": 3.3541
+      },
+      "jepa_perturbation": {
+        "episodes": 48,
+        "passed": 48,
+        "seconds": 28.97175,
+        "max_mm": 3.8263
+      },
+      "all": {
+        "episodes": 96,
+        "passed": 96,
+        "seconds": 26.246146,
+        "max_mm": 3.8263
+      }
+    },
+    "flagged": {
+      "jepa": 0,
+      "jepa_perturbation": 48
+    },
+    "steps_saved": {
+      "0": 36,
+      "930": 12,
+      "1395": 48
+    },
+    "sim_seconds_saved_per_trial": 1.6275
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "1": {
+    "frames": 11,
+    "poses": 576,
+    "steps": 11485,
+    "score_match": true,
+    "goal_match": true
+  },
+  "7": {
+    "frames": 13,
+    "poses": 718,
+    "steps": 14333,
+    "score_match": true,
+    "goal_match": true
+  }
+}

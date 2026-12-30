@@ -1,0 +1,10 @@
+{
+  "seed": 17,
+  "steps": 0,
+  "inverse_weight": 0.2,
+  "parameters": 2605,
+  "transitions": 768,
+  "train_forward_mse": 0.016048314049839973,
+  "train_action_accuracy": 0.0625,
+  "file_bytes": 13490
+}

@@ -1,0 +1,11 @@
+{
+  "method": "forward",
+  "successes": 192,
+  "episodes": 192,
+  "scores_sha256": "c0264ac80e6eff002ac3ec4069261ca4545601924ce11b289e82cbd90c836619",
+  "arch": "x86_64",
+  "os": "Linux",
+  "python": "3.12.3",
+  "mujoco": "4.2.0",
+  "numpy": "2.6.0"
+}

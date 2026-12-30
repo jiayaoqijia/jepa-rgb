@@ -2,6 +2,7 @@ compact.py text eol=lf
 *.jsonl text eol=lf
 *.mp4 binary
 *.npz binary
+*.npy binary
 *.png binary
 policy_src.py text eol=lf
 *.json text eol=lf

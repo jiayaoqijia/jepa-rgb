@@ -1,0 +1,17 @@
+{
+  "seed": 1830016831816388354,
+  "repeats": 4,
+  "sha256": "2e52de4a4f297f0208abfc67853f0c22d2ced5ad8f719fd656e3ebe1d5f6f340",
+  "benchmark": "3887a7df8eb57c78dc201614e3feb0b73075d23f",
+  "files": {
+    "controller.py": "6aef4a87f4bc10be7b8a18bd585904f09fa39955d078ae8108d4bc72c9ff5e64",
+    "entry.py": "cf3557a74f0bcd5a699afda43bb6eaf6b4c622024059d35fc95c9428dab91934",
+    "goal_jepa/model.py": "0add9b98fab6ccb06604971afafcfa10324e27c82a58967ef29234257603b84b",
+    "goal_jepa/camera.py": "52f1983093212a2e4b7f88a5f87676789455d7cbe641bf7e4b301c3e8bbdd223",
+    "goal_jepa/sim.py": "946c35ceb8c3c1a389b3d5f900e50f9d49547da3712a863287cdb9cf5f978e8e",
+    "goal_jepa/collect.py": "1b1b95bba89cf07b88769696e228d14f6ce80755d674203315d0b569e64b41b2",
+    "goal_jepa/evaluate.py": "9e89c231c4e066384948f729642d3c75d9becea2d27e2ea18a9bb774f4430f5d",
+    "goal_jepa/weights.npz": "03e41dbc762bd822de50ec9ad52326e0de868a07292f8bd679b925f9b03f6d0e",
+    "goal_jepa/training/transitions.npz": "2e687ee75e6ce3fd4481ec6e27554f20cece45458454f6dc80ed255996d59722"
+  }
+}

@@ -1,5 +1,11 @@
 # JEPA RGB
 
+**[Learned JEPA experiment](goal_jepa/README.md)** · [Watch the 29-second demo](https://raw.githubusercontent.com/jiayaoqijia/jepa-rgb/goal-jepa/goal_jepa/goal-jepa.mp4) · [Evidence and controls](goal_jepa/results/summary.json)
+
+Given a goal photo, the robot arranged the four letters in 12 orders held out from training. A 2,605-parameter model and a simple RGB matcher both passed 192/192 simulated trials. On 96 additional starts, an early stopping rule preserved the full score and saved 1.63 simulated seconds per trial. The new model chooses destinations. The hand-written controller handles the arms. The learned version takes 26,441 bytes including weights, or 28,668 bytes with adaptive stopping.
+
+## Original five-task release
+
 **Five simulated robot tasks in 1,593 bytes.** The controller passed all 2,100 fresh starts on six Linux dev VMs. It uses only RGB observations and emits both arms’ joint commands. The same program takes 1,837 bytes in the upstream checker’s format.
 
 [Release v3.0.0](https://github.com/jiayaoqijia/jepa-rgb/releases/tag/v3.0.0) · [Offline viewer](https://github.com/jiayaoqijia/jepa-rgb/releases/download/v3.0.0/jepa-rgb-review.html) · [Five tasks](https://github.com/jiayaoqijia/jepa-rgb/releases/download/v3.0.0/five-tasks.mp4) · [Recovery fixes](https://github.com/jiayaoqijia/jepa-rgb/releases/download/v3.0.0/recovery.mp4) · [Benchmark data](https://github.com/jiayaoqijia/jepa-rgb/releases/download/v3.0.0/jepa-rgb-benchmarks-v3.0.0.zip) · [MIT license](LICENSE)
@@ -12,7 +18,7 @@
 
 ## What the byte count includes
 
-[Jiayi’s challenge](https://x.com/Trinkle23897/status/2137792253796175998) asks how far a small hand-coded controller can get. Here JEPA is the word on the table. There is no trained world model. The policy identifies the task from the scene, requests head or wrist images and yields 14 actuator targets at 500 Hz. Calibration and color thresholds are specific to the simulated setup.
+[Jiayi’s challenge](https://x.com/Trinkle23897/status/2137792253796175998) asks how far a small hand-coded controller can get. In v3.0.0, JEPA is the word on the table. The original controller uses no trained world model. The policy identifies the task from the scene, requests head or wrist images and yields 14 actuator targets at 500 Hz. Calibration and color thresholds are specific to the simulated setup.
 
 | File | Bytes | Purpose |
 |---|---:|---|
